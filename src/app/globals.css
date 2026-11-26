@@ -24,7 +24,8 @@
 }
 
 :root {
-  --background: oklch(0.9646 0.0057 84.57);
+  /* --background: oklch(0.9646 0.0057 84.57); */
+  --background: oklch(0.9792 0.0106 291.96);
   --foreground: oklch(0.2614 0.0063 78.22);
   --border: oklch(0.2614 0.0063 78.22);
 
